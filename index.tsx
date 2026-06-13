@@ -68,7 +68,7 @@ function shouldBeNative() {
 
 const SessionsStore = findStoreLazy("SessionsStore");
 
-const StatusUtils = mapMangledModuleLazy(".concat(.5625*", {
+const StatusUtils = mapMangledModuleLazy([".5625*", "translate"], {
     useStatusFillColor: filters.byCode(".hex")
 });
 
