@@ -1,3 +1,6 @@
+> [!WARNING]
+> I'm not using Discord anymore because of privacy concerns. So my plugins are unmaintained and provided "as is". Feel free to fork, fix, improve, etc...
+
 # NotifyUserChanges
 
 Adds a notify option in the user context menu to get notified when a user changes voice channels or online status
